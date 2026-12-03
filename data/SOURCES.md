@@ -2,16 +2,16 @@
 
 This file is written by `scripts/collect-jobs.js` every time the collector runs. Do not edit it by hand.
 
-**Last run:** 2026-12-02 02:17 UTC · **33 of 57 sources work**
+**Last run:** 2026-12-03 07:09 UTC · **33 of 57 sources work**
 
 A source can fail because the company has no public board with that name (HTTP 404), the company moved to another system, or the service was down. Failed sources are skipped quietly. After 4 failures in a row a source is only retried on Mondays. To fix a wrong board name, edit `data/sources.json`.
 
 | Company | Board type | Board name | Last checked | Status | Jobs listed | Kept for you |
 | --- | --- | --- | --- | --- | --- | --- |
-| Careem | greenhouse | `careem` | 2026-12-02 02:17 UTC | ✅ works | 9 | 0 |
-| Cobblestone Energy | greenhouse | `cobblestoneenergy4` | 2026-12-02 02:17 UTC | ✅ works | 2 | 0 |
+| Careem | greenhouse | `careem` | 2026-12-03 07:09 UTC | ✅ works | 9 | 0 |
+| Cobblestone Energy | greenhouse | `cobblestoneenergy4` | 2026-12-03 07:09 UTC | ✅ works | 2 | 0 |
 | Tabby | greenhouse | `tabby` | 2026-11-30 08:12 UTC | ❌ Board not found (HTTP 404) |  |  |
-| Tamara | greenhouse | `tamara` | 2026-12-02 02:17 UTC | ✅ works | 36 | 1 |
+| Tamara | greenhouse | `tamara` | 2026-12-03 07:09 UTC | ✅ works | 36 | 1 |
 | Talabat | greenhouse | `talabat` | 2026-11-30 08:12 UTC | ❌ Board not found (HTTP 404) |  |  |
 | Noon | greenhouse | `noon` | 2026-11-30 08:12 UTC | ❌ Board not found (HTTP 404) |  |  |
 | Property Finder | greenhouse | `propertyfinder` | 2026-11-30 08:12 UTC | ❌ Board not found (HTTP 404) |  |  |
@@ -21,47 +21,47 @@ A source can fail because the company has no public board with that name (HTTP 4
 | Swvl | greenhouse | `swvl` | 2026-11-30 08:12 UTC | ❌ Board not found (HTTP 404) |  |  |
 | Anghami | greenhouse | `anghami` | 2026-11-30 08:12 UTC | ❌ Board not found (HTTP 404) |  |  |
 | Delivery Hero | greenhouse | `deliveryhero` | 2026-11-30 08:12 UTC | ❌ Board not found (HTTP 404) |  |  |
-| Datadog | greenhouse | `datadog` | 2026-12-02 02:17 UTC | ✅ works | 388 | 0 |
-| Databricks | greenhouse | `databricks` | 2026-12-02 02:17 UTC | ✅ works | 886 | 0 |
-| MongoDB | greenhouse | `mongodb` | 2026-12-02 02:17 UTC | ✅ works | 423 | 0 |
-| GitLab | greenhouse | `gitlab` | 2026-12-02 02:17 UTC | ✅ works | 242 | 0 |
-| Stripe | greenhouse | `stripe` | 2026-12-02 02:17 UTC | ✅ works | 765 | 0 |
-| Cloudflare | greenhouse | `cloudflare` | 2026-12-02 02:17 UTC | ✅ works | 541 | 1 |
-| Twilio | greenhouse | `twilio` | 2026-12-02 02:17 UTC | ✅ works | 116 | 0 |
-| Okta | greenhouse | `okta` | 2026-12-02 02:17 UTC | ✅ works | 364 | 0 |
-| Elastic | greenhouse | `elastic` | 2026-12-02 02:17 UTC | ✅ works | 364 | 0 |
+| Datadog | greenhouse | `datadog` | 2026-12-03 07:09 UTC | ✅ works | 387 | 0 |
+| Databricks | greenhouse | `databricks` | 2026-12-03 07:09 UTC | ✅ works | 879 | 0 |
+| MongoDB | greenhouse | `mongodb` | 2026-12-03 07:09 UTC | ✅ works | 426 | 0 |
+| GitLab | greenhouse | `gitlab` | 2026-12-03 07:09 UTC | ✅ works | 242 | 0 |
+| Stripe | greenhouse | `stripe` | 2026-12-03 07:09 UTC | ✅ works | 760 | 0 |
+| Cloudflare | greenhouse | `cloudflare` | 2026-12-03 07:09 UTC | ✅ works | 551 | 1 |
+| Twilio | greenhouse | `twilio` | 2026-12-03 07:09 UTC | ✅ works | 109 | 0 |
+| Okta | greenhouse | `okta` | 2026-12-03 07:09 UTC | ✅ works | 363 | 0 |
+| Elastic | greenhouse | `elastic` | 2026-12-03 07:09 UTC | ✅ works | 366 | 0 |
 | HubSpot | greenhouse | `hubspot` | 2026-11-30 08:12 UTC | ❌ Board not found (HTTP 404) |  |  |
-| Coinbase | greenhouse | `coinbase` | 2026-12-02 02:17 UTC | ✅ works | 260 | 0 |
-| Anthropic | greenhouse | `anthropic` | 2026-12-02 02:17 UTC | ✅ works | 635 | 0 |
-| Figma | greenhouse | `figma` | 2026-12-02 02:17 UTC | ✅ works | 137 | 0 |
-| Monzo | greenhouse | `monzo` | 2026-12-02 02:17 UTC | ✅ works | 61 | 0 |
+| Coinbase | greenhouse | `coinbase` | 2026-12-03 07:09 UTC | ✅ works | 258 | 0 |
+| Anthropic | greenhouse | `anthropic` | 2026-12-03 07:09 UTC | ✅ works | 644 | 0 |
+| Figma | greenhouse | `figma` | 2026-12-03 07:09 UTC | ✅ works | 136 | 0 |
+| Monzo | greenhouse | `monzo` | 2026-12-03 07:09 UTC | ✅ works | 64 | 0 |
 | Checkout.com | greenhouse | `checkoutcom` | 2026-11-30 08:12 UTC | ❌ Board not found (HTTP 404) |  |  |
 | Airwallex | greenhouse | `airwallex` | 2026-11-30 08:12 UTC | ❌ Board not found (HTTP 404) |  |  |
-| Samsara | greenhouse | `samsara` | 2026-12-02 02:17 UTC | ✅ works | 297 | 0 |
-| Remote.com | greenhouse | `remotecom` | 2026-12-02 02:17 UTC | ✅ works | 0 | 0 |
+| Samsara | greenhouse | `samsara` | 2026-12-03 07:09 UTC | ✅ works | 298 | 0 |
+| Remote.com | greenhouse | `remotecom` | 2026-12-03 07:09 UTC | ✅ works | 0 | 0 |
 | Rippling | greenhouse | `rippling` | 2026-11-30 08:12 UTC | ❌ Board not found (HTTP 404) |  |  |
-| Culture Amp | greenhouse | `cultureamp` | 2026-12-02 02:17 UTC | ✅ works | 25 | 0 |
+| Culture Amp | greenhouse | `cultureamp` | 2026-12-03 07:09 UTC | ✅ works | 25 | 0 |
 | Wise | greenhouse | `wiseplc` | 2026-11-30 08:12 UTC | ❌ Board not found (HTTP 404) |  |  |
-| Huspy | greenhouse-eu | `huspy` | 2026-12-02 02:17 UTC | ❌ fetch failed |  |  |
-| SumUp | greenhouse-eu | `sumup` | 2026-12-02 02:17 UTC | ❌ fetch failed |  |  |
-| N26 | greenhouse-eu | `n26` | 2026-12-02 02:17 UTC | ❌ fetch failed |  |  |
-| Binance | lever | `binance` | 2026-12-02 02:17 UTC | ✅ works | 4 | 0 |
+| Huspy | greenhouse-eu | `huspy` | 2026-12-03 07:09 UTC | ❌ fetch failed |  |  |
+| SumUp | greenhouse-eu | `sumup` | 2026-12-03 07:09 UTC | ❌ fetch failed |  |  |
+| N26 | greenhouse-eu | `n26` | 2026-12-03 07:09 UTC | ❌ fetch failed |  |  |
+| Binance | lever | `binance` | 2026-12-03 07:09 UTC | ✅ works | 4 | 0 |
 | Kitopi | lever | `kitopi` | 2026-11-30 08:12 UTC | ❌ Board not found (HTTP 404) |  |  |
-| Spotify | lever | `spotify` | 2026-12-02 02:17 UTC | ✅ works | 104 | 0 |
-| Palantir | lever | `palantir` | 2026-12-02 02:17 UTC | ✅ works | 303 | 0 |
+| Spotify | lever | `spotify` | 2026-12-03 07:09 UTC | ✅ works | 103 | 0 |
+| Palantir | lever | `palantir` | 2026-12-03 07:09 UTC | ✅ works | 304 | 0 |
 | Rapyd | lever | `rapyd` | 2026-11-30 08:12 UTC | ❌ Board not found (HTTP 404) |  |  |
 | Plaid | lever | `plaid` | 2026-11-30 08:12 UTC | ❌ Board not found (HTTP 404) |  |  |
-| Outreach | lever | `outreach` | 2026-12-02 02:17 UTC | ✅ works | 13 | 0 |
+| Outreach | lever | `outreach` | 2026-12-03 07:09 UTC | ✅ works | 11 | 0 |
 | Mistral AI | lever | `mistral` | 2026-11-30 08:12 UTC | ❌ Board not found (HTTP 404) |  |  |
-| Crypto.com | lever | `crypto` | 2026-12-02 02:17 UTC | ✅ works | 98 | 0 |
-| Deel | ashby | `deel` | 2026-12-02 02:17 UTC | ✅ works | 0 | 0 |
-| Notion | ashby | `notion` | 2026-12-02 02:17 UTC | ✅ works | 179 | 0 |
-| Ramp | ashby | `ramp` | 2026-12-02 02:17 UTC | ✅ works | 181 | 0 |
-| OpenAI | ashby | `openai` | 2026-12-02 02:17 UTC | ✅ works | 864 | 0 |
-| Linear | ashby | `linear` | 2026-12-02 02:17 UTC | ✅ works | 31 | 0 |
-| Supabase | ashby | `supabase` | 2026-12-02 02:17 UTC | ✅ works | 83 | 2 |
-| Perplexity | ashby | `perplexity` | 2026-12-02 02:17 UTC | ✅ works | 146 | 0 |
-| Cohere | ashby | `cohere` | 2026-12-02 02:17 UTC | ✅ works | 119 | 0 |
+| Crypto.com | lever | `crypto` | 2026-12-03 07:09 UTC | ✅ works | 101 | 0 |
+| Deel | ashby | `deel` | 2026-12-03 07:09 UTC | ✅ works | 0 | 0 |
+| Notion | ashby | `notion` | 2026-12-03 07:09 UTC | ✅ works | 178 | 0 |
+| Ramp | ashby | `ramp` | 2026-12-03 07:09 UTC | ✅ works | 175 | 0 |
+| OpenAI | ashby | `openai` | 2026-12-03 07:09 UTC | ✅ works | 873 | 0 |
+| Linear | ashby | `linear` | 2026-12-03 07:09 UTC | ✅ works | 31 | 0 |
+| Supabase | ashby | `supabase` | 2026-12-03 07:09 UTC | ✅ works | 82 | 2 |
+| Perplexity | ashby | `perplexity` | 2026-12-03 07:09 UTC | ✅ works | 144 | 0 |
+| Cohere | ashby | `cohere` | 2026-12-03 07:09 UTC | ✅ works | 118 | 0 |
 | Remote | ashby | `remote` | 2026-11-30 08:12 UTC | ❌ Board not found (HTTP 404) |  |  |
 | Bitpanda | ashby | `bitpanda` | 2026-11-30 08:12 UTC | ❌ Board not found (HTTP 404) |  |  |
-| Remotive (free remote-jobs API) | remotive | `all` | 2026-12-02 02:17 UTC | ✅ works | 16 | 2 |
+| Remotive (free remote-jobs API) | remotive | `all` | 2026-12-03 07:09 UTC | ✅ works | 16 | 2 |
