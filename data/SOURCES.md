@@ -2,16 +2,16 @@
 
 This file is written by `scripts/collect-jobs.js` every time the collector runs. Do not edit it by hand.
 
-**Last run:** 2027-01-01 19:48 UTC · **32 of 57 sources work**
+**Last run:** 2027-01-02 06:03 UTC · **32 of 57 sources work**
 
 A source can fail because the company has no public board with that name (HTTP 404), the company moved to another system, or the service was down. Failed sources are skipped quietly. After 4 failures in a row a source is only retried on Mondays. To fix a wrong board name, edit `data/sources.json`.
 
 | Company | Board type | Board name | Last checked | Status | Jobs listed | Kept for you |
 | --- | --- | --- | --- | --- | --- | --- |
-| Careem | greenhouse | `careem` | 2027-01-01 19:48 UTC | ✅ works | 7 | 0 |
-| Cobblestone Energy | greenhouse | `cobblestoneenergy4` | 2027-01-01 19:48 UTC | ✅ works | 2 | 0 |
+| Careem | greenhouse | `careem` | 2027-01-02 06:03 UTC | ✅ works | 7 | 0 |
+| Cobblestone Energy | greenhouse | `cobblestoneenergy4` | 2027-01-02 06:03 UTC | ✅ works | 2 | 0 |
 | Tabby | greenhouse | `tabby` | 2026-12-28 22:23 UTC | ❌ Board not found (HTTP 404) |  |  |
-| Tamara | greenhouse | `tamara` | 2027-01-01 19:48 UTC | ✅ works | 44 | 3 |
+| Tamara | greenhouse | `tamara` | 2027-01-02 06:03 UTC | ✅ works | 44 | 3 |
 | Talabat | greenhouse | `talabat` | 2026-12-28 22:23 UTC | ❌ Board not found (HTTP 404) |  |  |
 | Noon | greenhouse | `noon` | 2026-12-28 22:23 UTC | ❌ Board not found (HTTP 404) |  |  |
 | Property Finder | greenhouse | `propertyfinder` | 2026-12-28 22:23 UTC | ❌ Board not found (HTTP 404) |  |  |
@@ -21,47 +21,47 @@ A source can fail because the company has no public board with that name (HTTP 4
 | Swvl | greenhouse | `swvl` | 2026-12-28 22:23 UTC | ❌ Board not found (HTTP 404) |  |  |
 | Anghami | greenhouse | `anghami` | 2026-12-28 22:23 UTC | ❌ Board not found (HTTP 404) |  |  |
 | Delivery Hero | greenhouse | `deliveryhero` | 2026-12-28 22:23 UTC | ❌ Board not found (HTTP 404) |  |  |
-| Datadog | greenhouse | `datadog` | 2027-01-01 19:48 UTC | ✅ works | 373 | 0 |
-| Databricks | greenhouse | `databricks` | 2027-01-01 19:48 UTC | ✅ works | 683 | 0 |
-| MongoDB | greenhouse | `mongodb` | 2027-01-01 19:48 UTC | ✅ works | 426 | 0 |
-| GitLab | greenhouse | `gitlab` | 2027-01-01 19:48 UTC | ✅ works | 242 | 0 |
-| Stripe | greenhouse | `stripe` | 2027-01-01 19:48 UTC | ✅ works | 717 | 0 |
-| Cloudflare | greenhouse | `cloudflare` | 2027-01-01 19:48 UTC | ✅ works | 531 | 0 |
-| Twilio | greenhouse | `twilio` | 2027-01-01 19:48 UTC | ✅ works | 111 | 0 |
-| Okta | greenhouse | `okta` | 2027-01-01 19:48 UTC | ✅ works | 306 | 0 |
-| Elastic | greenhouse | `elastic` | 2027-01-01 19:48 UTC | ✅ works | 293 | 0 |
+| Datadog | greenhouse | `datadog` | 2027-01-02 06:03 UTC | ✅ works | 373 | 0 |
+| Databricks | greenhouse | `databricks` | 2027-01-02 06:03 UTC | ✅ works | 683 | 0 |
+| MongoDB | greenhouse | `mongodb` | 2027-01-02 06:03 UTC | ✅ works | 426 | 0 |
+| GitLab | greenhouse | `gitlab` | 2027-01-02 06:03 UTC | ✅ works | 240 | 0 |
+| Stripe | greenhouse | `stripe` | 2027-01-02 06:03 UTC | ✅ works | 716 | 0 |
+| Cloudflare | greenhouse | `cloudflare` | 2027-01-02 06:03 UTC | ✅ works | 531 | 0 |
+| Twilio | greenhouse | `twilio` | 2027-01-02 06:03 UTC | ✅ works | 111 | 0 |
+| Okta | greenhouse | `okta` | 2027-01-02 06:03 UTC | ✅ works | 306 | 0 |
+| Elastic | greenhouse | `elastic` | 2027-01-02 06:03 UTC | ✅ works | 293 | 0 |
 | HubSpot | greenhouse | `hubspot` | 2026-12-28 22:23 UTC | ❌ Board not found (HTTP 404) |  |  |
-| Coinbase | greenhouse | `coinbase` | 2027-01-01 19:48 UTC | ✅ works | 211 | 0 |
-| Anthropic | greenhouse | `anthropic` | 2027-01-01 19:48 UTC | ✅ works | 736 | 0 |
-| Figma | greenhouse | `figma` | 2027-01-01 19:48 UTC | ✅ works | 152 | 0 |
-| Monzo | greenhouse | `monzo` | 2027-01-01 19:48 UTC | ✅ works | 60 | 0 |
+| Coinbase | greenhouse | `coinbase` | 2027-01-02 06:03 UTC | ✅ works | 210 | 0 |
+| Anthropic | greenhouse | `anthropic` | 2027-01-02 06:03 UTC | ✅ works | 737 | 0 |
+| Figma | greenhouse | `figma` | 2027-01-02 06:03 UTC | ✅ works | 152 | 0 |
+| Monzo | greenhouse | `monzo` | 2027-01-02 06:03 UTC | ✅ works | 60 | 0 |
 | Checkout.com | greenhouse | `checkoutcom` | 2026-12-28 22:23 UTC | ❌ Board not found (HTTP 404) |  |  |
 | Airwallex | greenhouse | `airwallex` | 2026-12-28 22:23 UTC | ❌ Board not found (HTTP 404) |  |  |
-| Samsara | greenhouse | `samsara` | 2027-01-01 19:48 UTC | ✅ works | 306 | 0 |
-| Remote.com | greenhouse | `remotecom` | 2027-01-01 19:48 UTC | ✅ works | 0 | 0 |
+| Samsara | greenhouse | `samsara` | 2027-01-02 06:03 UTC | ✅ works | 311 | 0 |
+| Remote.com | greenhouse | `remotecom` | 2027-01-02 06:03 UTC | ✅ works | 0 | 0 |
 | Rippling | greenhouse | `rippling` | 2026-12-28 22:23 UTC | ❌ Board not found (HTTP 404) |  |  |
-| Culture Amp | greenhouse | `cultureamp` | 2027-01-01 19:48 UTC | ✅ works | 24 | 0 |
+| Culture Amp | greenhouse | `cultureamp` | 2027-01-02 06:03 UTC | ✅ works | 24 | 0 |
 | Wise | greenhouse | `wiseplc` | 2026-12-28 22:23 UTC | ❌ Board not found (HTTP 404) |  |  |
-| Huspy | greenhouse-eu | `huspy` | 2027-01-01 19:48 UTC | ❌ fetch failed |  |  |
-| SumUp | greenhouse-eu | `sumup` | 2027-01-01 19:48 UTC | ❌ fetch failed |  |  |
-| N26 | greenhouse-eu | `n26` | 2027-01-01 19:48 UTC | ❌ fetch failed |  |  |
-| Binance | lever | `binance` | 2027-01-01 19:48 UTC | ✅ works | 4 | 0 |
+| Huspy | greenhouse-eu | `huspy` | 2027-01-02 06:03 UTC | ❌ fetch failed |  |  |
+| SumUp | greenhouse-eu | `sumup` | 2027-01-02 06:03 UTC | ❌ fetch failed |  |  |
+| N26 | greenhouse-eu | `n26` | 2027-01-02 06:03 UTC | ❌ fetch failed |  |  |
+| Binance | lever | `binance` | 2027-01-02 06:03 UTC | ✅ works | 4 | 0 |
 | Kitopi | lever | `kitopi` | 2026-12-28 22:23 UTC | ❌ Board not found (HTTP 404) |  |  |
-| Spotify | lever | `spotify` | 2027-01-01 19:48 UTC | ✅ works | 0 | 0 |
-| Palantir | lever | `palantir` | 2027-01-01 19:48 UTC | ✅ works | 315 | 0 |
+| Spotify | lever | `spotify` | 2027-01-02 06:03 UTC | ✅ works | 0 | 0 |
+| Palantir | lever | `palantir` | 2027-01-02 06:03 UTC | ✅ works | 315 | 0 |
 | Rapyd | lever | `rapyd` | 2026-12-28 22:23 UTC | ❌ Board not found (HTTP 404) |  |  |
 | Plaid | lever | `plaid` | 2026-12-28 22:23 UTC | ❌ Board not found (HTTP 404) |  |  |
-| Outreach | lever | `outreach` | 2027-01-01 19:48 UTC | ✅ works | 13 | 0 |
+| Outreach | lever | `outreach` | 2027-01-02 06:03 UTC | ✅ works | 13 | 0 |
 | Mistral AI | lever | `mistral` | 2026-12-28 22:23 UTC | ❌ Board not found (HTTP 404) |  |  |
-| Crypto.com | lever | `crypto` | 2027-01-01 19:48 UTC | ✅ works | 114 | 0 |
+| Crypto.com | lever | `crypto` | 2027-01-02 06:03 UTC | ✅ works | 114 | 0 |
 | Deel | ashby | `deel` | 2026-12-28 22:23 UTC | ❌ Board not found (HTTP 404) |  |  |
-| Notion | ashby | `notion` | 2027-01-01 19:48 UTC | ✅ works | 174 | 0 |
-| Ramp | ashby | `ramp` | 2027-01-01 19:48 UTC | ✅ works | 175 | 0 |
-| OpenAI | ashby | `openai` | 2027-01-01 19:48 UTC | ✅ works | 875 | 0 |
-| Linear | ashby | `linear` | 2027-01-01 19:48 UTC | ✅ works | 31 | 0 |
-| Supabase | ashby | `supabase` | 2027-01-01 19:48 UTC | ✅ works | 76 | 1 |
-| Perplexity | ashby | `perplexity` | 2027-01-01 19:48 UTC | ✅ works | 155 | 0 |
-| Cohere | ashby | `cohere` | 2027-01-01 19:48 UTC | ✅ works | 139 | 0 |
+| Notion | ashby | `notion` | 2027-01-02 06:03 UTC | ✅ works | 174 | 0 |
+| Ramp | ashby | `ramp` | 2027-01-02 06:03 UTC | ✅ works | 175 | 0 |
+| OpenAI | ashby | `openai` | 2027-01-02 06:03 UTC | ✅ works | 875 | 0 |
+| Linear | ashby | `linear` | 2027-01-02 06:03 UTC | ✅ works | 31 | 0 |
+| Supabase | ashby | `supabase` | 2027-01-02 06:03 UTC | ✅ works | 76 | 1 |
+| Perplexity | ashby | `perplexity` | 2027-01-02 06:03 UTC | ✅ works | 155 | 0 |
+| Cohere | ashby | `cohere` | 2027-01-02 06:03 UTC | ✅ works | 139 | 0 |
 | Remote | ashby | `remote` | 2026-12-28 22:23 UTC | ❌ Board not found (HTTP 404) |  |  |
 | Bitpanda | ashby | `bitpanda` | 2026-12-28 22:23 UTC | ❌ Board not found (HTTP 404) |  |  |
-| Remotive (free remote-jobs API) | remotive | `all` | 2027-01-01 19:48 UTC | ✅ works | 9 | 2 |
+| Remotive (free remote-jobs API) | remotive | `all` | 2027-01-01 19:48 UTC | ⏭ skipped (checked recently) | 9 | 2 |
